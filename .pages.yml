@@ -1,1 +1,28 @@
 
+content:
+  - name: materials
+    label: Навчальні матеріали
+    type: collection
+    path: materials
+    fields:
+      - name: title
+        label: Назва матеріалу
+        type: string
+        required: true
+      - name: date
+        label: Дата публікації
+        type: date
+      - name: category
+        label: Розділ
+        type: string
+      - name: description
+        label: Короткий опис
+        type: text
+      - name: body
+        label: Зміст матеріалу
+        type: rich-text
+
+settings:
+  content:
+    merge: true
+
