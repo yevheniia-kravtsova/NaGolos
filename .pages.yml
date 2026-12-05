@@ -1,4 +1,8 @@
 
+media:
+  input: uploads
+  output: /NaGolos/uploads
+
 content:
   - name: materials
     label: Навчальні матеріали
@@ -28,3 +32,4 @@ content:
 settings:
   content:
     merge: true
+
