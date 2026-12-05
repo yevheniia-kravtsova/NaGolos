@@ -1,3 +1,4 @@
+
 content:
   - name: materials
     label: Навчальні матеріали
@@ -17,6 +18,9 @@ content:
       - name: description
         label: Короткий опис
         type: text
+      - name: image
+        label: Зображення
+        type: image
       - name: body
         label: Зміст матеріалу
         type: rich-text
@@ -24,4 +28,3 @@ content:
 settings:
   content:
     merge: true
-
